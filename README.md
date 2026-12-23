@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @bhumik-99
 - 👀 I’m interested in Programming , Sports and Music.
-- 🌱 I’m currently learning python , C++ .
+- 🌱 I’m currently learning tensorflow , RAG , CNN .
 - 📫 How to reach me-
   1. LinkedIn - Bhumik Sharma
       [](https://www.linkedin.com/in/bhumik-sharma-44635931a/)
